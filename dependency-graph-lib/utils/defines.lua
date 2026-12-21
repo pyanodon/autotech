@@ -18,13 +18,13 @@ return {
         train_out_of_fuel = 10,
         turret_fire = 7,
         turret_out_of_ammo = 6,
-        unclaimed_cargo = 14
+        unclaimed_cargo = 14,
     },
     behavior_result = {
         deleted = 3,
         fail = 1,
         in_progress = 0,
-        success = 2
+        success = 2,
     },
     build_check_type = {
         blueprint_ghost = 4,
@@ -32,18 +32,18 @@ return {
         manual = 1,
         manual_ghost = 3,
         script = 0,
-        script_ghost = 2
+        script_ghost = 2,
     },
     build_mode = {
         forced = 1,
         normal = 0,
-        superforced = 2
+        superforced = 2,
     },
     chain_signal_state = {
         all_open = 1,
         none = 0,
         none_open = 3,
-        partially_open = 2
+        partially_open = 2,
     },
     chunk_generated_status = {
         basic_tiles = 20,
@@ -51,7 +51,7 @@ return {
         custom_tiles = 10,
         entities = 50,
         nothing = 0,
-        tiles = 40
+        tiles = 40,
     },
     command = {
         attack = 1,
@@ -62,67 +62,67 @@ return {
         go_to_location = 2,
         group = 4,
         stop = 9,
-        wander = 6
+        wander = 6,
     },
     compound_command = {
         logical_and = 0,
         logical_or = 1,
-        return_last = 2
+        return_last = 2,
     },
     control_behavior = {
         cargo_landing_pad = {
             exclusive_mode = {
                 none = 2,
                 send_contents = 0,
-                set_requests = 1
-            }
+                set_requests = 1,
+            },
         },
         inserter = {
             hand_read_mode = {
                 hold = 1,
-                pulse = 0
-            }
+                pulse = 0,
+            },
         },
         lamp = {
             color_mode = {
                 color_mapping = 0,
                 components = 1,
-                packed_rgb = 2
-            }
+                packed_rgb = 2,
+            },
         },
         logistic_container = {
             exclusive_mode = {
                 none = 2,
                 send_contents = 0,
-                set_requests = 1
-            }
+                set_requests = 1,
+            },
         },
         mining_drill = {
             resource_read_mode = {
                 entire_patch = 1,
-                this_miner = 0
-            }
+                this_miner = 0,
+            },
         },
         roboport = {
             read_items_mode = {
                 logistics = 1,
                 missing_requests = 2,
-                none = 0
-            }
+                none = 0,
+            },
         },
         rocket_silo = {
             read_mode = {
                 logistic_inventory = 1,
                 none = 0,
-                orbital_requests = 2
-            }
+                orbital_requests = 2,
+            },
         },
         transport_belt = {
             content_read_mode = {
                 entire_belt_hold = 2,
                 hold = 1,
-                pulse = 0
-            }
+                pulse = 0,
+            },
         },
         type = {
             accumulator = 13,
@@ -156,8 +156,8 @@ return {
             train_stop = 8,
             transport_belt = 12,
             turret = 23,
-            wall = 15
-        }
+            wall = 15,
+        },
     },
     controllers = {
         character = 1,
@@ -166,29 +166,29 @@ return {
         ghost = 0,
         god = 2,
         remote = 7,
-        spectator = 5
+        spectator = 5,
     },
     deconstruction_item = {
         entity_filter_mode = {
             blacklist = 1,
-            whitelist = 0
+            whitelist = 0,
         },
         tile_filter_mode = {
             blacklist = 1,
-            whitelist = 0
+            whitelist = 0,
         },
         tile_selection_mode = {
             always = 1,
             never = 2,
             normal = 0,
-            only = 3
-        }
+            only = 3,
+        },
     },
     default_icon_size = 64,
     difficulty = {
         easy = 0,
         hard = 2,
-        normal = 1
+        normal = 1,
     },
     direction = {
         east = 4,
@@ -206,7 +206,7 @@ return {
         southwest = 10,
         west = 12,
         westnorthwest = 13,
-        westsouthwest = 11
+        westsouthwest = 11,
     },
     disconnect_reason = {
         afk = 6,
@@ -219,13 +219,13 @@ return {
         quit = 0,
         reconnect = 2,
         switching_servers = 11,
-        wrong_input = 3
+        wrong_input = 3,
     },
     distraction = {
         by_anything = 3,
         by_damage = 4,
         by_enemy = 1,
-        none = 0
+        none = 0,
     },
     entity_status = {
         broken = 4,
@@ -292,12 +292,12 @@ return {
         waiting_for_train = 50,
         waiting_in_orbit = 41,
         waiting_to_launch_rocket = 36,
-        working = 1
+        working = 1,
     },
     entity_status_diode = {
         green = 0,
         red = 1,
-        yellow = 2
+        yellow = 2,
     },
     events = {
         on_achievement_gained = 189,
@@ -492,7 +492,7 @@ return {
         script_raised_destroy = 81,
         script_raised_revive = 82,
         script_raised_set_tiles = 84,
-        script_raised_teleported = 83
+        script_raised_teleported = 83,
     },
     feature_flags = {
         freezing = true,
@@ -500,7 +500,7 @@ return {
         rail_bridges = true,
         segmented_units = true,
         space_travel = true,
-        spoiling = true
+        spoiling = true,
     },
     flow_precision_index = {
         fifty_hours = 5,
@@ -510,12 +510,12 @@ return {
         one_thousand_hours = 7,
         ten_hours = 4,
         ten_minutes = 2,
-        two_hundred_fifty_hours = 6
+        two_hundred_fifty_hours = 6,
     },
     game_controller_interaction = {
         always = 0,
         never = 2,
-        normal = 1
+        normal = 1,
     },
     group_state = {
         attacking_distraction = 2,
@@ -524,7 +524,7 @@ return {
         gathering = 0,
         moving = 1,
         pathfinding = 5,
-        wander_in_group = 6
+        wander_in_group = 6,
     },
     gui_type = {
         achievement = 8,
@@ -546,7 +546,7 @@ return {
         script_inventory = 23,
         server_management = 17,
         tile = 19,
-        trains = 7
+        trains = 7,
     },
     input_action = {
         activate_interrupt = 176,
@@ -815,11 +815,11 @@ return {
         upgrade_opened_blueprint_by_record = 139,
         use_item = 117,
         wire_dragging = 82,
-        write_to_console = 102
+        write_to_console = 102,
     },
     input_method = {
         game_controller = 1,
-        keyboard_and_mouse = 0
+        keyboard_and_mouse = 0,
     },
     inventory = {
         artillery_turret_ammo = 1,
@@ -872,7 +872,7 @@ return {
         spider_ammo = 3,
         spider_trash = 4,
         spider_trunk = 2,
-        turret_ammo = 1
+        turret_ammo = 1,
     },
     logistic_member_index = {
         character_provider = 2,
@@ -881,7 +881,7 @@ return {
         generic_on_off_behavior = 0,
         logistic_container = 0,
         spidertron_requester = 0,
-        vehicle_storage = 1
+        vehicle_storage = 1,
     },
     logistic_mode = {
         active_provider = 1,
@@ -889,29 +889,29 @@ return {
         none = 0,
         passive_provider = 4,
         requester = 3,
-        storage = 2
+        storage = 2,
     },
     mouse_button_type = {
         left = 2,
         middle = 8,
         none = 1,
-        right = 4
+        right = 4,
     },
     moving_state = {
         adaptive = 2,
         moving = 1,
         stale = 0,
-        stuck = 3
+        stuck = 3,
     },
     print_skip = {
         if_redundant = 1,
         if_visible = 2,
-        never = 0
+        never = 0,
     },
     print_sound = {
         always = 1,
         never = 0,
-        use_player_settings = 2
+        use_player_settings = 2,
     },
     prototypes = {
         achievement = {
@@ -945,56 +945,56 @@ return {
             ["space-connection-distance-traveled-achievement"] = 0,
             ["train-path-achievement"] = 0,
             ["use-entity-in-energy-production-achievement"] = 0,
-            ["use-item-achievement"] = 0
+            ["use-item-achievement"] = 0,
         },
         ["active-trigger"] = {
             ["chain-active-trigger"] = 0,
-            ["delayed-active-trigger"] = 0
+            ["delayed-active-trigger"] = 0,
         },
         ["airborne-pollutant"] = {
-            ["airborne-pollutant"] = 0
+            ["airborne-pollutant"] = 0,
         },
         ["ambient-sound"] = {
-            ["ambient-sound"] = 0
+            ["ambient-sound"] = 0,
         },
         ["ammo-category"] = {
-            ["ammo-category"] = 0
+            ["ammo-category"] = 0,
         },
         animation = {
-            animation = 0
+            animation = 0,
         },
         ["asteroid-chunk"] = {
-            ["asteroid-chunk"] = 0
+            ["asteroid-chunk"] = 0,
         },
         ["autoplace-control"] = {
-            ["autoplace-control"] = 0
+            ["autoplace-control"] = 0,
         },
         ["burner-usage"] = {
-            ["burner-usage"] = 0
+            ["burner-usage"] = 0,
         },
         ["collision-layer"] = {
-            ["collision-layer"] = 0
+            ["collision-layer"] = 0,
         },
         ["custom-event"] = {
-            ["custom-event"] = 0
+            ["custom-event"] = 0,
         },
         ["custom-input"] = {
-            ["custom-input"] = 0
+            ["custom-input"] = 0,
         },
         ["damage-type"] = {
-            ["damage-type"] = 0
+            ["damage-type"] = 0,
         },
         decorative = {
-            ["optimized-decorative"] = 0
+            ["optimized-decorative"] = 0,
         },
         ["deliver-category"] = {
-            ["deliver-category"] = 0
+            ["deliver-category"] = 0,
         },
         ["deliver-impact-combination"] = {
-            ["deliver-impact-combination"] = 0
+            ["deliver-impact-combination"] = 0,
         },
         ["editor-controller"] = {
-            ["editor-controller"] = 0
+            ["editor-controller"] = 0,
         },
         entity = {
             accumulator = 0,
@@ -1128,7 +1128,7 @@ return {
             ["underground-belt"] = 0,
             unit = 0,
             ["unit-spawner"] = 0,
-            wall = 0
+            wall = 0,
         },
         equipment = {
             ["active-defense-equipment"] = 0,
@@ -1141,31 +1141,31 @@ return {
             ["movement-bonus-equipment"] = 0,
             ["night-vision-equipment"] = 0,
             ["roboport-equipment"] = 0,
-            ["solar-panel-equipment"] = 0
+            ["solar-panel-equipment"] = 0,
         },
         ["equipment-category"] = {
-            ["equipment-category"] = 0
+            ["equipment-category"] = 0,
         },
         ["equipment-grid"] = {
-            ["equipment-grid"] = 0
+            ["equipment-grid"] = 0,
         },
         fluid = {
-            fluid = 0
+            fluid = 0,
         },
         font = {
-            font = 0
+            font = 0,
         },
         ["fuel-category"] = {
-            ["fuel-category"] = 0
+            ["fuel-category"] = 0,
         },
         ["god-controller"] = {
-            ["god-controller"] = 0
+            ["god-controller"] = 0,
         },
         ["gui-style"] = {
-            ["gui-style"] = 0
+            ["gui-style"] = 0,
         },
         ["impact-category"] = {
-            ["impact-category"] = 0
+            ["impact-category"] = 0,
         },
         item = {
             ammo = 0,
@@ -1188,137 +1188,137 @@ return {
             ["space-platform-starter-pack"] = 0,
             ["spidertron-remote"] = 0,
             tool = 0,
-            ["upgrade-item"] = 0
+            ["upgrade-item"] = 0,
         },
         ["item-group"] = {
-            ["item-group"] = 0
+            ["item-group"] = 0,
         },
         ["item-subgroup"] = {
-            ["item-subgroup"] = 0
+            ["item-subgroup"] = 0,
         },
         ["map-gen-presets"] = {
-            ["map-gen-presets"] = 0
+            ["map-gen-presets"] = 0,
         },
         ["map-settings"] = {
-            ["map-settings"] = 0
+            ["map-settings"] = 0,
         },
         ["module-category"] = {
-            ["module-category"] = 0
+            ["module-category"] = 0,
         },
         ["mouse-cursor"] = {
-            ["mouse-cursor"] = 0
+            ["mouse-cursor"] = 0,
         },
         ["noise-expression"] = {
-            ["noise-expression"] = 0
+            ["noise-expression"] = 0,
         },
         ["noise-function"] = {
-            ["noise-function"] = 0
+            ["noise-function"] = 0,
         },
         particle = {
-            ["optimized-particle"] = 0
+            ["optimized-particle"] = 0,
         },
         procession = {
-            procession = 0
+            procession = 0,
         },
         ["procession-layer-inheritance-group"] = {
-            ["procession-layer-inheritance-group"] = 0
+            ["procession-layer-inheritance-group"] = 0,
         },
         quality = {
-            quality = 0
+            quality = 0,
         },
         recipe = {
-            recipe = 0
+            recipe = 0,
         },
         ["recipe-category"] = {
-            ["recipe-category"] = 0
+            ["recipe-category"] = 0,
         },
         ["remote-controller"] = {
-            ["remote-controller"] = 0
+            ["remote-controller"] = 0,
         },
         ["resource-category"] = {
-            ["resource-category"] = 0
+            ["resource-category"] = 0,
         },
         shortcut = {
-            shortcut = 0
+            shortcut = 0,
         },
         sound = {
-            sound = 0
+            sound = 0,
         },
         ["space-connection"] = {
-            ["space-connection"] = 0
+            ["space-connection"] = 0,
         },
         ["space-location"] = {
             planet = 0,
-            ["space-location"] = 0
+            ["space-location"] = 0,
         },
         ["spectator-controller"] = {
-            ["spectator-controller"] = 0
+            ["spectator-controller"] = 0,
         },
         sprite = {
-            sprite = 0
+            sprite = 0,
         },
         surface = {
-            surface = 0
+            surface = 0,
         },
         ["surface-property"] = {
-            ["surface-property"] = 0
+            ["surface-property"] = 0,
         },
         technology = {
-            technology = 0
+            technology = 0,
         },
         tile = {
-            tile = 0
+            tile = 0,
         },
         ["tile-effect"] = {
-            ["tile-effect"] = 0
+            ["tile-effect"] = 0,
         },
         ["tips-and-tricks-item"] = {
-            ["tips-and-tricks-item"] = 0
+            ["tips-and-tricks-item"] = 0,
         },
         ["tips-and-tricks-item-category"] = {
-            ["tips-and-tricks-item-category"] = 0
+            ["tips-and-tricks-item-category"] = 0,
         },
         ["trigger-target-type"] = {
-            ["trigger-target-type"] = 0
+            ["trigger-target-type"] = 0,
         },
         ["trivial-smoke"] = {
-            ["trivial-smoke"] = 0
+            ["trivial-smoke"] = 0,
         },
         tutorial = {
-            tutorial = 0
+            tutorial = 0,
         },
         ["utility-constants"] = {
-            ["utility-constants"] = 0
+            ["utility-constants"] = 0,
         },
         ["utility-sounds"] = {
-            ["utility-sounds"] = 0
+            ["utility-sounds"] = 0,
         },
         ["utility-sprites"] = {
-            ["utility-sprites"] = 0
+            ["utility-sprites"] = 0,
         },
         ["virtual-signal"] = {
-            ["virtual-signal"] = 0
-        }
+            ["virtual-signal"] = 0,
+        },
     },
     rail_connection_direction = {
         left = 0,
         none = 3,
         right = 2,
-        straight = 1
+        straight = 1,
     },
     rail_direction = {
         back = 1,
-        front = 0
+        front = 0,
     },
     rail_layer = {
         elevated = 1,
-        ground = 0
+        ground = 0,
     },
     relative_gui_position = {
         bottom = 1,
         left = 2,
         right = 3,
-        top = 0
+        top = 0,
     },
     relative_gui_type = {
         accumulator_gui = "accumulator-gui",
@@ -1394,30 +1394,30 @@ return {
         transport_belt_gui = "transport-belt-gui",
         turret_gui = "turret-gui",
         upgrade_item_gui = "upgrade-item-gui",
-        wall_gui = "wall-gui"
+        wall_gui = "wall-gui",
     },
     render_mode = {
         chart = 2,
         chart_zoomed_in = 3,
-        game = 1
+        game = 1,
     },
     rich_text_setting = {
         disabled = 0,
         enabled = 17,
-        highlight = 30
+        highlight = 30,
     },
     riding = {
         acceleration = {
             accelerating = 1,
             braking = 2,
             nothing = 0,
-            reversing = 3
+            reversing = 3,
         },
         direction = {
             left = 0,
             right = 2,
-            straight = 1
-        }
+            straight = 1,
+        },
     },
     robot_order_type = {
         construct = 2,
@@ -1428,7 +1428,7 @@ return {
         pickup = 0,
         pickup_items = 8,
         repair = 1,
-        upgrade = 5
+        upgrade = 5,
     },
     rocket_silo_status = {
         arms_advance = 6,
@@ -1445,24 +1445,24 @@ return {
         lights_blinking_open = 2,
         rocket_flying = 11,
         rocket_ready = 7,
-        rocket_rising = 5
+        rocket_rising = 5,
     },
     selection_mode = {
         alt_reverse_select = 5,
         alt_select = 2,
         reverse_select = 4,
-        select = 1
+        select = 1,
     },
     shooting = {
         not_shooting = 0,
         shooting_enemies = 1,
-        shooting_selected = 2
+        shooting_selected = 2,
     },
     signal_state = {
         closed = 1,
         open = 0,
         reserved = 2,
-        reserved_by_circuit_network = 3
+        reserved_by_circuit_network = 3,
     },
     space_platform_state = {
         no_path = 5,
@@ -1472,7 +1472,7 @@ return {
         starter_pack_requested = 8,
         waiting_at_station = 6,
         waiting_for_departure = 3,
-        waiting_for_starter_pack = 0
+        waiting_for_starter_pack = 0,
     },
     target_type = {
         commandable = 16,
@@ -1492,7 +1492,7 @@ return {
         render_object = 12,
         space_platform = 13,
         surface = 14,
-        train = 15
+        train = 15,
     },
     train_state = {
         arrive_signal = 3,
@@ -1504,7 +1504,7 @@ return {
         no_schedule = 1,
         on_the_path = 0,
         wait_signal = 4,
-        wait_station = 6
+        wait_station = 6,
     },
     transport_line = {
         left_line = 1,
@@ -1516,7 +1516,7 @@ return {
         secondary_left_line = 3,
         secondary_left_split_line = 7,
         secondary_right_line = 4,
-        secondary_right_split_line = 8
+        secondary_right_split_line = 8,
     },
     wire_connector_id = {
         circuit_green = 2,
@@ -1527,16 +1527,16 @@ return {
         combinator_output_red = 3,
         pole_copper = 5,
         power_switch_left_copper = 5,
-        power_switch_right_copper = 6
+        power_switch_right_copper = 6,
     },
     wire_origin = {
         player = 1,
         radars = 3,
-        script = 2
+        script = 2,
     },
     wire_type = {
         copper = 1,
         green = 3,
-        red = 2
-    }
+        red = 2,
+    },
 }

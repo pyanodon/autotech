@@ -18,7 +18,7 @@ local technology_functor = object_node_functor:new(object_types.technology,
         end
         local prerequisites = {}
         for prerequisite in pairs(prerequisites_deduped) do
-            prerequisites[#prerequisites+1] = prerequisite
+            prerequisites[#prerequisites + 1] = prerequisite
         end
         requirement_node:add_new_object_dependent_requirement_table(prerequisites, technology_requirements.prerequisite, object, requirement_nodes, object.configuration)
 

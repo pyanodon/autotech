@@ -1,6 +1,6 @@
 require "dependency-graph-lib.data"
 
-data:extend {{
+data:extend{{
     type = "mod-data",
     name = "autotech-config",
     data = {
@@ -39,8 +39,8 @@ data:extend {{
         -- List of science packs that don't trigger cost (unit count) halving when reached
         tech_cost_nonhalved_packs = {},
         victory_tech = "space-science-pack",
-        verbose_logging = settings.startup["autotech-verbose-logging"].value == true
-    }
+        verbose_logging = settings.startup["autotech-verbose-logging"].value == true,
+    },
 }}
 
 if mods["space-age"] then
@@ -96,26 +96,26 @@ local created_items = function()
         ["pistol"] = 1,
         ["firearm-magazine"] = 10,
         ["burner-mining-drill"] = 1,
-        ["stone-furnace"] = 1
+        ["stone-furnace"] = 1,
     }
 end
 
 local respawn_items = function()
     return {
         ["pistol"] = 1,
-        ["firearm-magazine"] = 10
+        ["firearm-magazine"] = 10,
     }
 end
 
 local ship_items = function()
     return {
-        ["firearm-magazine"] = 8
+        ["firearm-magazine"] = 8,
     }
 end
 
 local debris_items = function()
     return {
-        ["iron-plate"] = 8
+        ["iron-plate"] = 8,
     }
 end
 

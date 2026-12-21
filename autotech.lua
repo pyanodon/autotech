@@ -73,7 +73,7 @@ function auto_tech:run()
 end
 
 function auto_tech:vanilla_massaging()
-    for _, always_available_entity_type in pairs {
+    for _, always_available_entity_type in pairs{
         "entity-ghost",
         "tile-ghost",
         "item-entity",
@@ -477,7 +477,7 @@ function auto_tech:set_tech_unit()
         -- get the relative depth of the technology compared to the science pack, as a percentage
         local relative_depth_percent = -1
         local absolute_depth_in_science_tier = technology_node.depth
-        for i = #depths_of_science_packs, 2, -1 do -- work from largest to smallest, end at 2 as we won't be adjusting automation tech costs
+        for i = #depths_of_science_packs, 2, -1 do                          -- work from largest to smallest, end at 2 as we won't be adjusting automation tech costs
             local current_tier_depth = depths_of_science_packs[i].depth + 1 -- Add one as we want the first tech, not the science pack
             if technology_node.depth >= current_tier_depth then
                 -- relative depth is not used if the highest pack is excluded from halving logic
@@ -523,7 +523,7 @@ function auto_tech:set_tech_unit()
                 " and a relative depth in the science tier of ",
                 relative_depth_percent,
                 ". Calculated science pack cost is ",
-                factorio_tech.unit.count
+                factorio_tech.unit.count,
             })
         end
         if relative_depth_percent >= 0 then
